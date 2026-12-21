@@ -37,8 +37,8 @@
 
 | Proyecto | Descripción | Stack |
 |----------|-------------|-------|
-| [💰 App financiera](#) | App de escritorio para el control de finanzas personales | Laravel · NativePHP |
-| [🛒 Monitor de ofertas](#) | Rastrea ofertas de Mercado Libre según tus favoritos | Laravel · NativePHP |
+| [🦖 JurassicApp](https://leofadev.github.io) | Catálogo de dinosaurios que consume una API propia hecha en Google Apps Script | React.js · Apps Script |
+| [📝 Generador de commits](#) | Genera mensajes de commit con Conventional Commits + Gitmoji | HTML · CSS · JavaScript |
 | [📁 Portafolio](#) | Mi portafolio personal (en construcción) | React.js |
 
 ---
@@ -57,10 +57,7 @@
 <img src="https://skillicons.dev/icons?i=mysql,git,github,gitlab" />
 
 ### Herramientas
-<img src="https://skillicons.dev/icons?i=vscode,postman,bash,powershell" />
-
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-<img src="https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
+<img src="https://skillicons.dev/icons?i=vscode,postman,bash,powershell" /> <img src="assets/jira.svg" width="48" alt="Jira" title="Jira" /> <img src="assets/appsscript.svg" width="48" alt="Google Apps Script" title="Google Apps Script" />
 
 </div>
 
@@ -98,14 +95,7 @@
 
 ## 🌐 Conéctate conmigo
 
-<a href="https://www.linkedin.com/in/leonardo-pinto-b72b1a24a" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:pintoleonardo1023@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=leofadev&color=blue&style=flat-square&label=Visitas+al+perfil" alt="Contador de visitas" />
+<a href="https://www.linkedin.com/in/leonardo-pinto-b72b1a24a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:pintoleonardo1023@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <img src="https://komarev.com/ghpvc/?username=leofadev&color=2F81F7&style=for-the-badge&label=Visitas+al+perfil" alt="Contador de visitas" />
 
 **¡Gracias por visitar mi perfil! 🚀**
 
