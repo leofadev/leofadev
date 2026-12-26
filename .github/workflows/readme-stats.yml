@@ -18,7 +18,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=leofadev&show_icons=true&locale=es&theme=tokyonight&hide_border=true&bg_color=0D1117
+          options: username=leofadev&show_icons=true&locale=es&theme=tokyonight&hide_border=true&bg_color=0D1117&hide_rank=true&hide=contribs&include_all_commits=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
