@@ -31,18 +31,6 @@
 
 ---
 
-## 📂 Proyectos destacados
-
-<!-- Reemplaza los "#" por el enlace de cada repositorio -->
-
-| Proyecto | Descripción | Stack |
-|----------|-------------|-------|
-| [🦖 JurassicApp](https://leofadev.github.io) | Catálogo de dinosaurios que consume una API propia hecha en Google Apps Script | React.js · Apps Script |
-| [📝 Generador de commits](#) | Genera mensajes de commit con Conventional Commits + Gitmoji | HTML · CSS · JavaScript |
-| [📁 Portafolio](#) | Mi portafolio personal (en construcción) | React.js |
-
----
-
 <div align="center">
 
 ## 🛠️ Tecnologías y herramientas
@@ -54,7 +42,7 @@
 <img src="https://skillicons.dev/icons?i=php,laravel" />
 
 ### Base de datos y control de versiones
-<img src="https://skillicons.dev/icons?i=mysql,git,github,gitlab" />
+<img src="https://skillicons.dev/icons?i=mysql,git,github" />
 
 ### Herramientas
 <img src="https://skillicons.dev/icons?i=vscode,postman,bash,powershell" /> <img src="assets/jira.svg" width="48" alt="Jira" title="Jira" /> <img src="assets/appsscript.svg" width="48" alt="Google Apps Script" title="Google Apps Script" />
@@ -67,8 +55,8 @@
 
 ## 📊 Estadísticas de GitHub
 
-<img src="https://github-readme-stats.vercel.app/api?username=leofadev&show_icons=true&locale=es&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estadísticas de GitHub" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leofadev&layout=compact&locale=es&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top lenguajes" height="165" />
+<img src="./profile/stats.svg" alt="Estadísticas de GitHub" height="165" />
+<img src="./profile/top-langs.svg" alt="Top lenguajes" height="165" />
 
 <img src="https://streak-stats.demolab.com?user=leofadev&theme=tokyonight&hide_border=true&background=0D1117&locale=es" alt="Racha de contribuciones" />
 
